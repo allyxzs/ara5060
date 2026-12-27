@@ -1,0 +1,10 @@
+name: ara5060
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Animated Shorts Planner — Local animated shorts planner with goals, tasks, deadlines and on-device reminders (ARA 5060, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5060:
+    main: src/main.cr
