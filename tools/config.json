@@ -1,0 +1,33 @@
+{
+ "n": 5060,
+ "name": "Animated Shorts Planner",
+ "function": "Local animated shorts planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff79c6",
+ "layout": "page",
+ "port": 50600,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned animated shorts",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/><path d=\"M52 48 l24 12-24 12 Z\" fill=\"#ff79c6\"/><path d=\"M28 34 v52 M92 34 v52 M28 47 h-8 M28 73 h-8 M100 47 h-8 M100 73 h-8\" stroke=\"#ff79c6\" stroke-width=\"5\"/></svg>"
+}
